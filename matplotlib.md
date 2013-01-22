@@ -1,0 +1,1 @@
+This page is for ways to make PythonTeX work with [matplotlib](http://matplotlib.org/) more conveniently.
