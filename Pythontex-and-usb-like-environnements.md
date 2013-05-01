@@ -7,7 +7,7 @@ This allows to limit your Python modules installed on your pc to a minimum :
 
 Procedure (tested for pythontex0.11, TexLive 2012, WinPython-32bit-3.3.0.0beta2, xetex compilation method):
 - install "pythontex" the standard way on your pc,
-- for convenience, copy pythontex.exe executable in the same directory python.exe
+- for convenience, copy pythontex.exe executable in the same directory as python.exe (C:\Python33 for example)
 
 - Usage :
   . prepare a my_directory\testme.tex file with numpy functions, which is only in your winpython
