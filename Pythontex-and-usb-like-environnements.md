@@ -1,14 +1,25 @@
 Pythontex can be nice to use with an usb-like python distribution, like for example, winpython.
-
-This allows to limit your Python modules installed on your pc to a minimum :
-- python,
-- pygmentize,
-- pythontex.
-
-Procedure (tested for pythontex0.11, TexLive 2012, WinPython-32bit-3.3.0.0beta2, xetex compilation method):
-- install "pythontex" the standard way on your pc,
-- for convenience, copy pythontex.exe executable in the same directory as python.exe (C:\Python33 for example)
-
+<br/>
+This allows to :<br/>
+* limit your Python modules installed on your base pc to a minimum :<br/>
+- python,<br/>
+- pygmentize,<br/>
+- pythontex.<br/>
+* use pythontex with python 3.3 and python 2.7 complete distributions simultaneously.<br/>
+<br/>
+Procedure :<br/>
+- initial test environment (whatever more recent of those software should work) :<br/>
+  . Operating system : Windows vista 32bit,<br/>
+  . Python version on the PC : 3.3.0,<br/>
+  . Winpython Distributions : <br/>
+        .. WinPython-32bit-2.7.3.3.exe, (python2.7, matplotlib, numpy, scipy, pandas, ...)<br/>
+        .. WinPython-32bit-3.3.0.0beta2 (python3.3, matplotlib, numpy, scipy, pandas, ...)<br/>
+  . Tex Distribution : TexLive 2012 <br/>
+  . Tex Editor : Texmaker 4.01 (usb)<br/> 
+  . Compilation method : xelatex -8bit -shell-escape -synctex=1 -interaction=nonstopmode %.tex <br/>
+- install "pythontex" the standard way on your pc,<br/>
+- for convenience, copy pythontex.exe executable in the same directory as python.exe (C:\Python33 in this  test case)<br/>
+<br/>
 - Usage :<br/>
   . prepare a my_directory\testme.tex file with numpy functions, which is only in your winpython<br/>
    (use the standard pythontex_gallery.tex as the proof-of-concept example)<br/>
@@ -29,5 +40,12 @@ Procedure (tested for pythontex0.11, TexLive 2012, WinPython-32bit-3.3.0.0beta2,
 <br/>
   . rerun your Text file,<br/>
   .... the numpy graphic is there, it works \o/ !<br/>
+<br/>
 
-
+Nota Bene : 
+If you have non-ascii (french,...) characters, it works less good with winpython 2.7 :<br/>
+"""<br/>
+PythonTeX error<br/>
+    Non-ascii character(s) near line 105<br/>
+    Non-ascii characters are not allowed in console environments under Python 2<br/>
+"""<br/>
