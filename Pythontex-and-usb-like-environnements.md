@@ -48,8 +48,11 @@ Procedure :<br/>
 <br/>
 
 Nota :<br/> 
-If you have non-ascii (french,...) characters in the python code in your .tex file, pythontex will generate errors if you use winpython 2.7, and the pdf will contain some "?? PythonTeX ??" instead of the whished result.<br/><br/>
-Typicall "Second pass" error will be : <br/>
+If you have non-ascii (french,...) characters in the python code in your .tex file :<br/>
+   * pythontex will work great with winpython 3.3,<br/> 
+   * but, pythontex will generate errors with winpython 2.7, and :
+    - the associated part of the pdf will contain "?? PythonTeX ??" instead of the whished result with non-ascii characters.<br/>
+    - Typicall "Second pass" error will be : <br/>
 ........<br/>
     PythonTeX error<br/>
         Non-ascii character(s) near line 105<br/>
