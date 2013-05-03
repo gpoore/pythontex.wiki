@@ -15,8 +15,8 @@ Procedure :<br/>
     - Operating system : Windows vista 32bit,<br/>
     - Python version on the PC : 3.3.0,<br/>
     - Winpython usb Distributions unpacked somewhere on the pc : <br/>
-        .. WinPython-32bit-2.7.3.3.exe, (python2.7, matplotlib, numpy, scipy, pandas, ...)<br/>
-        .. WinPython-32bit-3.3.0.0beta2 (python3.3, matplotlib, numpy, scipy, pandas, ...)<br/>
+        .. WinPython-32bit-2.7.3.3 (python2.7, matplotlib, numpy, scipy, pandas, ...)<br/>
+        .. WinPython-32bit-3.3.1.0 (python3.3, matplotlib, numpy, scipy, pandas, ...)<br/>
     - Tex Distribution : TexLive 2012 <br/>
     - Tex Editor : Texmaker 4.01 (usb) (with fast compilation = xelatex+pdf) <br/> 
     - Compilation method : xelatex -8bit -shell-escape -synctex=1 -interaction=nonstopmode %.tex <br/>
