@@ -15,8 +15,8 @@ Procedure :<br/>
     - Operating system : Windows vista 32bit,<br/>
     - Python version on the PC : 3.3.0,<br/>
     - Winpython usb Distributions unpacked somewhere on the pc : <br/>
-        .. WinPython-32bit-2.7.3.3 (python2.7, matplotlib, numpy, scipy, pandas, ...)<br/>
-        .. WinPython-32bit-3.3.1.0 (python3.3, matplotlib, numpy, scipy, pandas, ...)<br/>
+        .. WinPython-32bit-2.7.3.3 (python2.7, matplotlib, numpy, scipy, pandas, sympy, ipython ...)<br/>
+        .. WinPython-32bit-3.3.1.0 (python3.3, matplotlib, numpy, scipy, pandas, sympy, ipython ...)<br/>
     - Tex Distribution : TexLive 2012 <br/>
     - Tex Editor : Texmaker 4.01 (usb) (with fast compilation = xelatex+pdf) <br/> 
     - Compilation method : xelatex -8bit -shell-escape -synctex=1 -interaction=nonstopmode %.tex <br/>
@@ -25,18 +25,16 @@ Procedure :<br/>
     - for convenience, copy pythontex.exe executable in the same directory as python.exe (C:\Python33 in our test case)<br/>
 <br/>
 * working with both Python Distributions :<br/>
-    - prepare a my_directory\testme.tex file using functions only in your winpython distributions :<br/>
-        .. suggestion : use the standard pythontex_gallery.tex as your first proof-of-concept example,<br/>
+    - prepare a my_tests\testme.tex file using functions only in your winpython distributions :<br/>
+        (sugestion : use a copy of the demo file pythontex_gallery.tex for your first try)<br/>
     - "First pass" : <br/>
-        .. compile it with your Tex distribution (don't forget "-escape-shell", plus "-8bit" options if xelatex),<br/>
-        .. the "First pass" will generate a big list of errors, which is normal :<br/>
-          ... "Package pdftex.def Error: File `myplot.pdf' not found" = the matplotlib is not generated yet by pythontex,<br/>
-          ... "Package PythonTeX Warning: Missing autoprint content on input line 78" = the running result of the python code to prepare by pythontex is not ran et<br/>
-          ... "Package PythonTeX Warning: Non-existent Pygments content on input line 180" = the python code to prepare by pythontex is not prepared yet <br/>
-        .. "Package PythonTeX Warning: Non-existent printed content on input line 216" = the running result of the python code to prepare by pythontex is not ran yet<br/>
-        .. .... about 40 NORMAL errors for the First pass of the standard example. <br/>
-             DON'T PANIC ! Everything is normal
- <br/>
+        .. compile it with your Tex distribution (with "-escape-shell", plus "-8bit" options if xelatex),<br/>
+        .. The "First pass" will generate a big list of errors, because the "Second pass didn't occure yet" :<br/>
+          ... "Package pdftex.def Error: File `myplot.pdf' not found",<br/>
+          ... "Package PythonTeX Warning: Missing autoprint content on input line nnn"<br/>
+          ... "Package PythonTeX Warning: Non-existent Pygments content on input line nnn"<br/>
+          ... "Package PythonTeX Warning: Non-existent printed content on input line nnn"<br/>
+
     - "Second pass" : <br/>
         .. launch the "WinPython Command Prompt.exe" of your winpython <br/>
         .. from this dos window, type "pythontex.exe my_directory\testme.tex" and enter,<br/>
