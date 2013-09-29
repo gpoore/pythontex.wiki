@@ -1,3 +1,5 @@
+This page is for working with floating point numbers, where additional tricks are shown for numbers with SI units.
+
 Say you want to write something like this:
 ```latex
 \begin{pylabcode}
