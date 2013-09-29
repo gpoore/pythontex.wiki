@@ -13,4 +13,4 @@ Pages on using PythonTeX with particular packages
 
 * [SymPy](https://github.com/gpoore/pythontex/wiki/SymPy)
 * [matplotlib](https://github.com/gpoore/pythontex/wiki/matplotlib)
-* [Floating point and SI units](https://github.com/gpoore/pythontex/wiki/float)
+* [Floating point and SI units](https://github.com/gpoore/pythontex/wiki/Floating-point-and-SI-units)
