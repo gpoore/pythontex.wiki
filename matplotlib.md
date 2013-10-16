@@ -22,7 +22,7 @@ def savefig(name="", legend=False, fig=None):
   # Default name
   if name == "":
     global figCount
-    name = "autoFig{}{}{}-{}".format(pytex.input_type, pytex.input_session, pytex.input_group, figCount)
+    name = "autoFig{}{}{}-{}".format(pytex.input_family, pytex.input_session, pytex.input_restart, figCount)
     figCount += 1
   # Legend, put a nice legend on top of the figure (you may need to adjust this!)
   if legend and len(fig.gca().get_legend_handles_labels()[0]) != 0: # if axis has labels
