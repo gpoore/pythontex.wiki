@@ -15,15 +15,13 @@ fig_label_prefix = 'fig'
 # Track figure numbers to create unique auto-generated names
 fig_count = 0
 
-def savefig(name='', legend=False, fig=None):
+def savefig(name='', legend=False, fig=None, ext='.pdf'):
     '''
     Save the current figure (or `fig`) to file using `plt.savefig()`.
     If called with no arguments, automatically generate a unique filename.
     Return the filename.
     '''
     # Get name (without extension) and extension
-    # Start with default extension
-    ext = 'pdf'
     if not name:
         global fig_count
         # Need underscores or other delimiters between `input_*` variables
@@ -46,7 +44,7 @@ def savefig(name='', legend=False, fig=None):
                 box = ax.get_position()
                 ax.set_position([box.x0, box.y0, box.width, box.height*0.9])
         leg = ax.legend(loc="upper center", bbox_to_anchor=(0.5, 1.04), ncol=3, bbox_transform=fig.transFigure, frameon=False)
-    fig.savefig(name + '.' + ext)
+    fig.savefig(name + ext)
     fig.clf()
     return name
 
@@ -96,7 +94,8 @@ The figure for the example considered at the beginning may now be created very s
 x = linspace(0, pi)
 plt.plot(x, sin(x), label='sin(x)')
 plt.plot(x, cos(x), label='cos(x)')
-fig = latex_figure()
+name = savefig()
+fig = latex_figure(name)
 \end{pylabcode}
 \pylab{fig}
 ```
