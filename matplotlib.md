@@ -24,9 +24,9 @@ def savefig(name='', legend=False, fig=None, ext='.pdf'):
     # Get name (without extension) and extension
     if not name:
         global fig_count
-        # Need underscores or other delimiters between `input_*` variables
-        # to ensure uniqueness
-        name = 'auto_fig_{}_{}_{}-{}'.format(pytex.input_family, pytex.input_session, pytex.input_restart, fig_count)
+        # `pytex.id` is a unique identifier for the session;
+        # it's `<family>_<session>_<restart>`
+        name = 'auto_fig_{}-{}'.format(pytex.id, fig_count)
         fig_count += 1
     else:
         if len(name) > 4 and name[:-4] in ['.pdf', '.svg', '.png', '.jpg']:
